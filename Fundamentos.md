@@ -32,6 +32,28 @@ Há linguagens que possuem tipagem estática, ou seja, uma determinada variável
 
 # Comentários
 
-* Comentário de uma linha: //
-* Comentário de múltiplas linhas: /* */ 
+```
+   //Comentário de uma linha
+   
+   /* Comentário de 
+      múltiplas 
+      linhas 
+   */ 
 
+```
+
+# Constantes
+
+      const nomeConst = valor
+
+# Variáveis
+
+* É recomendado utilizar _let_
+* Quando trabalha-se com _var_, embora não faça o menor sentido, pode-se redeclarar uma variável no mesmo escopo
+
+      var nomeVar = valor
+
+      let nomeLet = valor
+
+
+  
